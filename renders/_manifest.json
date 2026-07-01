@@ -1,0 +1,28 @@
+{
+  "done": [
+    "geodesic_raw",
+    "geodesic_gm",
+    "henon_raw",
+    "henon_gm",
+    "kickedrotor_raw",
+    "kickedrotor_gm",
+    "mira_raw",
+    "mira_gm",
+    "lorenz_raw",
+    "lorenz_gm",
+    "rossler_raw",
+    "rossler_gm",
+    "mandelbrot_raw",
+    "mandelbrot_gm",
+    "hofstadter_raw",
+    "hofstadter_gm",
+    "hofstadter_chern_sci",
+    "hofstadter_wannier_sci",
+    "hyperbolic_raw",
+    "hyperbolic_gm",
+    "thinfilm_raw",
+    "thinfilm_gm"
+  ],
+  "errors": [],
+  "running": false
+}

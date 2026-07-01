@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geoviz — Render All</title>
+    <style>
+      body { margin: 0; background: #0b0b0e; color: #aabbcc; font: 12px 'JetBrains Mono', monospace; }
+      header { padding: 12px 16px; border-bottom: 1px solid #1e1e22; position: sticky; top: 0; background: #101012; z-index: 2; }
+      h1 { font-size: 13px; margin: 0 0 4px; color: #aabbdd; letter-spacing: 1px; }
+      #status { color: #7788aa; font-size: 11px; }
+      #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; padding: 16px; }
+      .card { background: #0e0e11; border: 1px solid #1e1e22; border-radius: 4px; overflow: hidden; }
+      .card h2 { font-size: 11px; margin: 0; padding: 6px 8px; color: #8899bb; border-bottom: 1px solid #1e1e22; text-transform: uppercase; letter-spacing: 1px; }
+      .pair { display: flex; }
+      .pair figure { margin: 0; flex: 1; }
+      .pair figcaption { font-size: 9px; color: #556677; padding: 3px 6px; text-align: center; }
+      .pair img { width: 100%; display: block; background: #000; }
+      .err { color: #cc5544; padding: 8px; font-size: 10px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>GEODESIC VISUALIZER — FILM-GRADE RENDER GALLERY</h1>
+      <div id="status">starting…</div>
+    </header>
+    <div id="grid"></div>
+    <script type="module" src="/src/renderAll.js"></script>
+  </body>
+</html>

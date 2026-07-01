@@ -1,0 +1,101 @@
+{
+  "schema": "geoviz.sequence/1",
+  "created": "2026-06-14T13:51:10.476Z",
+  "module": "hofstadter",
+  "tier": "final",
+  "seed": 1337,
+  "format": {
+    "name": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "aspect": "16:9"
+  },
+  "supersample": 2,
+  "fps": 24,
+  "totalFrames": 160,
+  "params": {
+    "qMax": 80,
+    "lambda": 1,
+    "theta": 0,
+    "colorMode": "chern",
+    "blur": 0,
+    "bloom": 0
+  },
+  "tracks": {
+    "qMax": {
+      "keys": [
+        {
+          "frame": 0,
+          "value": 10
+        },
+        {
+          "frame": 160,
+          "value": 64
+        }
+      ],
+      "space": "linear",
+      "easing": "easeInOut",
+      "interp": "linear"
+    }
+  },
+  "look": {
+    "preset": "scientific",
+    "bypass": true,
+    "nonDeterministic": false,
+    "exposure": 0,
+    "whiteBalance": {
+      "temp": 0,
+      "tint": 0
+    },
+    "halation": {
+      "amount": 0,
+      "threshold": 0.75,
+      "radius": 6
+    },
+    "bloom": 0,
+    "tone": {
+      "curve": "aces",
+      "contrast": 1,
+      "shoulder": 0.5
+    },
+    "lift": 0,
+    "highlightRolloff": 0,
+    "saturation": 1,
+    "splitTone": {
+      "shadow": [
+        0,
+        0,
+        0
+      ],
+      "highlight": [
+        0,
+        0,
+        0
+      ],
+      "strength": 0
+    },
+    "redLock": false,
+    "grain": {
+      "amount": 0,
+      "size": 1,
+      "animate": false
+    },
+    "vignette": {
+      "amount": 0,
+      "feather": 0.5
+    },
+    "framing": {
+      "aspect": null,
+      "gateWeave": 0
+    },
+    "overlayAboveGrade": true,
+    "output": "baked"
+  },
+  "colormap": "chern",
+  "output": {
+    "mode": "baked",
+    "bitDepth": 8,
+    "naming": "frame_%05d.png",
+    "cdlSidecar": null
+  }
+}

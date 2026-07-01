@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Geoviz — Final Sequence Render</title>
+    <style>
+      body { margin: 0; background: #0b0b0e; color: #aabbcc; font: 12px 'JetBrains Mono', monospace; }
+      header { padding: 12px 16px; border-bottom: 1px solid #1e1e22; }
+      h1 { font-size: 13px; margin: 0 0 4px; color: #aabbdd; letter-spacing: 1px; }
+      #status { color: #7788aa; font-size: 11px; }
+      #preview { display: block; margin: 16px; max-width: calc(100vw - 32px); border: 1px solid #1e1e22; background: #000; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>HOFSTADTER \u00B7 FINAL 4K SEQUENCE</h1>
+      <div id="status">starting\u2026</div>
+    </header>
+    <img id="preview" alt="latest frame" />
+    <script type="module" src="/src/renderSeq.js"></script>
+  </body>
+</html>
